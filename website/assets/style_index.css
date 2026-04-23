@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    background-color: #f0f2f5;
+    font-family: Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+/* --- TÍTULO DO TOPO (Área Laranja) --- */
+.titulo-topo {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #1c1e21;
+}
+
+/* --- CONTAINER DO CONTEÚDO --- */
+.content-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px; /* Espaço entre a imagem e o card */
+    width: 100%;
+}
+
+/* --- SEÇÃO DA IMAGEM (Área Verde) --- */
+.secao-imagem {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end; /* Alinha a imagem à direita de sua div */
+    max-width: 580px;
+}
+
+.secao-imagem img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+/* --- SEÇÃO DE LOGIN (Área Vermelha) --- */
+.secao-login {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start; /* Alinha o card à esquerda de sua div */
+}
+
+.card-login {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1), 0 8px 16px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card-login h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    color: #1c1e21;
+}
+
+/* --- FORMULÁRIO E BOTÕES --- */
+.card-login input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 17px;
+    box-sizing: border-box; /* Garante que o padding não aumente a largura */
+}
+
+.btn-entrar {
+    width: 100%;
+    background-color: #1877f2; /* Azul Facebook */
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.link-esqueci {
+    color: #1877f2;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.divisor {
+    border: 0;
+    border-top: 1px solid #dadde1;
+    margin: 20px 0;
+}
+
+.btn-cadastro {
+    background-color: #42b72a; /* Verde Facebook */
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    display: inline-block;
+}
